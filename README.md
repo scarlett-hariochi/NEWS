@@ -30,3 +30,19 @@ The system allows healthcare staff to register patients, record clinical assessm
 
 ## 📁 Project Structure
 
+src
+├── main
+│ └── java
+│ └── org.example
+│ ├── app → Main class
+│ ├── icu → Application menu and control
+│ ├── model → Entities (Patient, Score, Parameters, RiskLevel)
+│ ├── service → Calculation logic (Calculator)
+│ ├── observer → System observer
+│ └── util → Utilities (DateUtil)
+└── test
+└── java
+└── org.example
+├── service → Calculator tests
+└── util → DateUtil tests
+
